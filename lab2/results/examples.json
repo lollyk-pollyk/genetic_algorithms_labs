@@ -1,0 +1,34 @@
+[
+ {
+  "name": "допустимый 1 (жадная эвристика)",
+  "cost": 155768.37,
+  "over_budget": 0.0,
+  "stock_shortage": 0,
+  "benefit": 11465.19,
+  "feasible": true
+ },
+ {
+  "name": "допустимый 2 (лучший ГА)",
+  "cost": 155938.08,
+  "over_budget": 0.0,
+  "stock_shortage": 0,
+  "benefit": 11468.46,
+  "feasible": true
+ },
+ {
+  "name": "недопустимый 1 (случайный вектор)",
+  "cost": 321858.53,
+  "over_budget": 165913.18,
+  "stock_shortage": 0,
+  "benefit": 6677.23,
+  "feasible": false
+ },
+ {
+  "name": "недопустимый 2 (нехватка 1 ед. по позиции 1)",
+  "cost": 37206.8,
+  "over_budget": 0.0,
+  "stock_shortage": 1,
+  "benefit": 5794.09,
+  "feasible": false
+ }
+]

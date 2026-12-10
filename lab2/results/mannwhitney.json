@@ -1,0 +1,6 @@
+{
+ "B_repair_uniform vs A_penalty_uniform": 6.786038616738627e-08,
+ "B_repair_uniform vs C_repair_onepoint": 0.029433273016760353,
+ "A_penalty_uniform vs D_penalty_k0.2": 7.391885085973474e-07,
+ "B_repair_uniform vs E_random_feasible": 6.786038616738627e-08
+}
